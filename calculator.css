@@ -3,6 +3,10 @@ html[lang=en] b,html[lang=zh-CN] i{display:none}b,i{font:inherit}
 header,.row,label{display:flex;align-items:center;justify-content:space-between;gap:10px}
 header{padding-bottom:18px;border-bottom:2px solid}
 a,button,summary{font:inherit;color:inherit;font-weight:bold;cursor:pointer}a{text-underline-offset:5px}
+a,button,input,summary{min-height:44px}
+a,button,summary{min-width:44px}
+a{display:inline-flex;align-items:center}
+summary{padding-block:10px}
 button{background:none;border:0;padding:4px 0;text-decoration:underline;text-underline-offset:4px}
 .logo{text-decoration:none;font-size:20px;letter-spacing:-.6px}
 .eyebrow{display:inline-block;margin-top:44px;background:#ff592f;font:900 13px monospace;padding:5px 10px;border:2px solid;border-radius:20px}

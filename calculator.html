@@ -1,0 +1,41 @@
+<!doctype html><html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AI 接单成本计算器 · First Sale Arena</title>
+<meta name="description" content="做了四个样片，成交一单，算上人工还剩多少？离线计算 AI 项目的报价底线。 Estimate project costs including unpaid previews.">
+<meta property="og:title" content="AI 创业第一单，算上没卖掉的样片还赚多少？">
+<link rel="stylesheet" href="calculator.css"><script src="calculator.js" defer></script>
+</head>
+<body><header><a class="logo" id="arena" href="https://d349gmtlk3a606.cloudfront.net/?src=cost">✳ First Sale Arena</a><button id="lang">English</button></header>
+<main>
+<div class="eyebrow">FIELD TOOL &nbsp; / &nbsp; 01</div>
+<h1><b>四次提案，一次成交。<br>这单还赚多少？</b><i>Four pitches. One sale.<br>What did you earn?</i></h1>
+<p><b>一次成交有时要靠好几次没卖出去的样片。填入一组同类项目的平均成本，看看报价能不能覆盖它们。</b><i>Unpaid pitches are part of the job. Enter your average numbers for a batch of similar projects and see what a win covers.</i></p>
+<section>
+<form id="cost">
+<div class="row"><strong><b>你的估算</b><i>Your estimates</i></strong><button id="reset" type="reset"><b>恢复示例</b><i>Reset example</i></button></div>
+<fieldset><legend><b>获客</b><i>Finding a buyer</i></legend>
+<label><b>平均提案几次成交一单</b><i>Pitches per sale</i><input id="tries" value="4" type="number" required min="1" max="100000" step="any"></label>
+<label><b>每次提案用时（分钟）</b><i>Minutes per pitch</i><input id="minutes" value="30" type="number" required min="0" max="100000" step="any"></label>
+<label><b>每次试做工具费（美元）</b><i>Tools per pitch ($)</i><input id="demo" value="5" type="number" min="0" max="1000000" required step="any"></label></fieldset>
+<fieldset><legend><b>成交后</b><i>After the sale</i></legend>
+<label><b>制作与返工（小时）</b><i>Delivery + revision hours</i><input id="hours" value="6" type="number" min="0" max="100000" required step="any"></label>
+<label><b>全程人工单价（美元 / 时）</b><i>Labor per hour ($)</i><input id="rate" value="25" type="number" min="0" max="1000000" required step="any"></label>
+<label><b>交付工具及其他费用（美元）</b><i>Other delivery costs ($)</i><input id="other" value="30" type="number" min="0" max="1000000" required step="any"></label>
+<label><b>收款费率（%）</b><i>Payment fee (%)</i><input id="fee" value="3" type="number" min="0" max="99.99" required step="any"></label>
+<label><b>单笔报价（美元）</b><i>Price per sale ($)</i><input id="price" value="500" type="number" min="0" max="10000000" required step="any"></label>
+</fieldset></form>
+<aside><div id="sheet" aria-live="polite">
+<b>每次成交的估算结余</b><i>Estimated surplus per sale</i><output id="net">—</output>
+<div class="row"><b>提案成本合计</b><i>All pitching costs</i><output id="lost"></output></div>
+<div class="row"><b>制作成本</b><i>Delivery costs</i><output id="work"></output></div>
+<div class="row"><b>收款费用</b><i>Payment fees</i><output id="fees"></output></div>
+<div class="row"><b>保本报价</b><i>Break-even price</i><output id="floor"></output></div>
+<div class="row"><b>多返工 2 小时后剩余</b><i>With 2 extra hours</i><output id="extra"></output></div>
+<p id="note"></p><button id="copy" type="button"><b>复制我的测算</b><i>Copy estimate</i></button>
+</div>
+<p class="small"><b>示例数据。未列入的税费、退款和固定开支需另扣。所有输入仅在本机计算，不上传，也不写入分享链接。</b><i>Sample numbers. Deduct any omitted taxes, refunds and overhead separately. Inputs stay on this device and out of links.</i></p>
+<a id="test" href="https://d349gmtlk3a606.cloudfront.net/?src=cost#films"><b>来看看两支样片，你愿意买哪支？ ↗</b><i>Try the two-film buyer test ↗</i></a>
+</aside></section>
+<details><summary><b>怎么算的？</b><i>How it works</i></summary>
+<p><b>提案成本含成交那次在内的所有试做。每笔结余等于报价扣除收款费、提案和交付成本。保本报价等于提案和交付成本之和除以（1 − 收款费率），向上取整到美分。没有成交时请单独记录全部试做损失。</b><i>Count every pitch, including the one that wins. Deduct fees and both pitching and delivery costs from the price. The break-even price divides those costs by one minus the fee rate and rounds up to the cent. Track all pitch costs as losses when there are no sales.</i></p></details>
+</main></body></html>

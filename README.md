@@ -4,6 +4,8 @@
 
 [Try the calculator](https://d349gmtlk3a606.cloudfront.net/calculator.html?lang=en&src=github) · [Watch two 30-second films](https://d349gmtlk3a606.cloudfront.net/?lang=en&src=github#films) · [中文工具](https://d349gmtlk3a606.cloudfront.net/calculator.html?lang=zh&src=githubcn) · [中文盲选](https://d349gmtlk3a606.cloudfront.net/?lang=zh&src=githubcn#films)
 
+**Making a demo?** [Get two free opening lines for your product](https://github.com/metaeye51-cmd/first-sale-arena/issues/1) · [中文免费试写](https://github.com/metaeye51-cmd/first-sale-arena/issues/1) — share one public sentence about who it's for and what it does.
+
 ## Run locally
 
 Save `calculator.html`, `calculator.js` and `calculator.css` in the same folder. Open `calculator.html` in a browser. No installation, API key, wallet or server is needed. Calculations run locally. The offline copy makes no analytics requests. The hosted version counts anonymous visits unless disabled. Neither version sends your cost figures to a server.

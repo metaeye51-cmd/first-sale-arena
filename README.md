@@ -4,6 +4,10 @@
 
 [Try the calculator](https://d349gmtlk3a606.cloudfront.net/calculator.html?lang=en&src=github) · [Watch two 30-second films](https://d349gmtlk3a606.cloudfront.net/?lang=en&src=github#films) · [中文工具](https://d349gmtlk3a606.cloudfront.net/calculator.html?lang=zh&src=githubcn) · [中文盲选](https://d349gmtlk3a606.cloudfront.net/?lang=zh&src=githubcn#films)
 
+**Would you keep watching?** We're letting visitors reject both openings for our own pilot. [Pick a line or skip both](https://d349gmtlk3a606.cloudfront.net/five.html?lang=en&src=arenatest#v1.WyIwMTE5OTVjYzUyOWI3NDM1OTRiNWMxMmJjZjFhYzlhYSIsIkNhbiBhbiBBSSB0ZWFtIHdpbiBpdHMgZmlyc3QgcGF5aW5nIGN1c3RvbWVyIGluIHNldmVuIGRheXM_IiwiV291bGQgeW91IGhpcmUgYW4gQUkgdGVhbSBhZnRlciB3YXRjaGluZyBhIDMwLXNlY29uZCBkZW1vPyJd) · [中文投票，两句都可以划走](https://d349gmtlk3a606.cloudfront.net/five.html?lang=zh&src=arenatest#v1.WyIxYzZkNmY2M2MzZWUxYjljZjAzNGFjMjQyZWY2NjVmZCIsIue7mSBBSSDkuIPlpKnvvIzlroPog73mi7_kuIvnrKzkuIDkuKrku5jotLnlrqLmiLflkJfvvJ8iLCLlj6rnnIsgMzAg56eS5L2c5ZOB77yM5L2g5pWi5oqK6aKE566X5Lqk57uZIEFJIOWboumYn-WQl--8nyJd)
+
+Choose **Test my product** to make a separate ballot for your audience. Keep the link to see the tally. Anyone with the link can read the two lines, so use only public copy. No login or email required.
+
 **Making a demo?** [Get two free opening lines for your product](https://github.com/metaeye51-cmd/first-sale-arena/issues/1) · [中文免费试写](https://github.com/metaeye51-cmd/first-sale-arena/issues/1) — share one public sentence about who it's for and what it does.
 
 ## Run locally
